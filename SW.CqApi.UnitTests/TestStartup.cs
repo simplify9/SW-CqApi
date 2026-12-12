@@ -40,7 +40,7 @@ namespace SW.CqApi.UnitTests
                     ValidIssuer = "cqapi",
                     ValidAudience = "cqapi",
                     IssuerSigningKey =
-                        new SymmetricSecurityKey(Encoding.UTF8.GetBytes("6547647654764764767657658658758765876532542"))
+                        new SymmetricSecurityKey(Encoding.UTF8.GetBytes("unit-test-signing-key-not-a-secret-0123456789"))
                 };
             });
         }
